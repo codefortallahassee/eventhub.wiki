@@ -14,11 +14,11 @@ Experiments in new innovative ways of visualizing community events by integratin
 # Components
 
 ## Geocoder
-Input: user enters (place, provider=?), defaults to a free geocoder provider without rate limits (not selected yet)
-Output: (latitude, longitude)
-CLI Params: -p, --place and --g, --geocoder
-Modules: [Geocoder](https://geocoder.readthedocs.io/)
-Snippets: [Mapbox Places](https://gist.github.com/bpeterso2000/d1bfedb74cf7672ee991)
+* **Input**: user enters (place, provider=?), defaults to a free geocoder provider without rate limits (not selected yet)
+* **Output**: (latitude, longitude)
+* **CLI Params**: -p, --place and --g, --geocoder
+* **Modules**: [Geocoder](https://geocoder.readthedocs.io/)
+* **Snippets**: [Mapbox Places](https://gist.github.com/bpeterso2000/d1bfedb74cf7672ee991)
 
 
  
