@@ -22,7 +22,9 @@ Experiments in new innovative ways of visualizing community events by integratin
       "within": 50,
       "units": "mi"
     }
-    # _Date_ can be: "Today", "This Week", "Next week", and months by name, e.g. "October". Exact ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
+    # date can be: "Today", "This Week", "Next week"
+    # or months by name, e.g. "October"
+    # or date ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
 
 **Output**: 
 
