@@ -26,18 +26,29 @@ Experiments in new innovative ways of visualizing community events by integratin
     # or months by name, e.g. "October"
     # or date ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
 
-**Output**: 
+**Output**: tuple of events generator
 
-    {
-      "event_title": "",
-      "start_time": "",
-      "latitude": ""
-      "longitude": ""
-    }
+    (
+      {
+        "event_title": "",
+        "start_time": "",
+        "latitude": ""
+        "longitude": ""
+      }, ...
+    )
 
 * **CLI Params**: (-l, --location), (-w, --within), (-d, --date)
 * **Modules**: [Eventful API](https://api.eventful.com/libs/python/)
 * **Snippets**: [get-events.py](https://gist.github.com/bpeterso2000/940b11d8fa64a48c3bd1a7548de956b3)
+
+## Get Tweets
+* **Input**: q ([query](https://dev.twitter.com/rest/reference/get/search/tweets))
+* **Output**: (tweet, ...) tuple of tweets generator
+* **CLI Params**: (-t, --tweets)
+* **Modules**: [Twython](https://twython.readthedocs.io)
+* **Snippet**: [get-tweets.py](https://gist.github.com/bpeterso2000/e139a142aed676ec69c6b7d1a1f84142)
+* **Notes**: May require paging to retrieve more than 100 tweets
+
 
 
  
