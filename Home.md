@@ -15,6 +15,7 @@ Experiments in new innovative ways of visualizing community events by integratin
 
 ## Get Events
 * **Input**: user entered with the following defaults
+    
     {
       "location": "Tallahassee, FL",
       "date": "This Week",
