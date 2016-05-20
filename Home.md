@@ -15,6 +15,7 @@ Experiments in new innovative ways of visualizing community events by integratin
 
 ## Get Events
 **Input**: user entered with the following defaults
+
     {
       "location": "Tallahassee, FL",
       "date": "This Week",
@@ -24,6 +25,7 @@ Experiments in new innovative ways of visualizing community events by integratin
     # _Date_ can be: "Today", "This Week", "Next week", and months by name, e.g. "October". Exact ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
 
 **Output**: 
+
     {
       "event_title": "",
       "start_time": "",
