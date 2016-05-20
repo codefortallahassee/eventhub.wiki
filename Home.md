@@ -23,7 +23,9 @@ Experiments in new innovative ways of visualizing community events by integratin
       "units": "mi"
     }
     # _Date_ can be: "Today", "This Week", "Next week", and months by name, e.g. "October". Exact ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
+
 * **Output**: 
+
     {
       "event_title": "",
       "start_time": "",
