@@ -14,8 +14,7 @@ Experiments in new innovative ways of visualizing community events by integratin
 # Components
 
 ## Get Events
-* **Input**: user entered with the following defaults
-    
+**Input**: user entered with the following defaults
     {
       "location": "Tallahassee, FL",
       "date": "This Week",
@@ -24,15 +23,15 @@ Experiments in new innovative ways of visualizing community events by integratin
     }
     # _Date_ can be: "Today", "This Week", "Next week", and months by name, e.g. "October". Exact ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
 
-* **Output**: 
-
+**Output**: 
     {
       "event_title": "",
       "start_time": "",
       "latitude": ""
       "longitude": ""
     }
-**CLI Params**: (-l, --location), (-w, --within), (-d, --date)
+
+* **CLI Params**: (-l, --location), (-w, --within), (-d, --date)
 * **Modules**: [Eventful API](https://api.eventful.com/libs/python/)
 * **Snippets**: [get-events.py](https://gist.github.com/bpeterso2000/940b11d8fa64a48c3bd1a7548de956b3)
 
