@@ -13,12 +13,25 @@ Experiments in new innovative ways of visualizing community events by integratin
 
 # Components
 
-## Geocoder
-* **Input**: user enters (place, provider=?), defaults to a free geocoder provider without rate limits (not selected yet)
-* **Output**: (latitude, longitude)
-* **CLI Params**: -p, --place and --g, --geocoder
-* **Modules**: [Geocoder](https://geocoder.readthedocs.io/)
-* **Snippets**: [Mapbox Places](https://gist.github.com/bpeterso2000/d1bfedb74cf7672ee991)
+## Get Events
+* **Input**: user entered with the following defaults
+    {
+      "location": "Tallahassee, FL",
+      "date": "This Week",
+      "within": 50,
+      "units": "mi"
+    }
+    # _Date_ can be: "Today", "This Week", "Next week", and months by name, e.g. "October". Exact ranges can be specified the form 'YYYYMMDD00-YYYYMMDD00'
+* **Output**: 
+    {
+      "event_title": "",
+      "start_time": "",
+      "latitude": ""
+      "longitude": ""
+    }
+**CLI Params**: (-l, --location), (-w, --within), (-d, --date)
+* **Modules**: [Eventful API](https://api.eventful.com/libs/python/)
+* **Snippets**: [get-events.py](https://gist.github.com/bpeterso2000/940b11d8fa64a48c3bd1a7548de956b3)
 
 
  
